@@ -13,3 +13,16 @@ const person = {
     console.log(`Hi! I'm ${this.name.first}.`);
   },
 };
+
+person.age = 45;
+person["name"]["last"] = "Cratchit";
+
+person["eyes"] = "hazel";
+person.farewell = function () {
+  console.log("Bye everybody!");
+};
+
+const myDataName = "height";
+const myDataValue = "1.75m";
+
+person[myDataName] = myDataValue;
