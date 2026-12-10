@@ -1,28 +1,13 @@
-const person = {
-  name: {
-    first: "John",
-    last: "Smith",
-  },
-  age: 32,
-  bio() {
-    console.log(
-      `${this.name.first} ${this.name.last} is ${this.age} years old.`,
-    );
-  },
+const person1 = {
+  name: "Chris",
   introduceSelf() {
-    console.log(`Hi! I'm ${this.name.first}.`);
+    console.log(`Hi! My name is ${this.name}.`);
   },
 };
 
-person.age = 45;
-person["name"]["last"] = "Cratchit";
-
-person["eyes"] = "hazel";
-person.farewell = function () {
-  console.log("Bye everybody!");
+const person2 = {
+  name: "Deepti",
+  introduceSelf() {
+    console.log(`Hi! My name is ${this.name}.`);
+  },
 };
-
-const myDataName = "height";
-const myDataValue = "1.75m";
-
-person[myDataName] = myDataValue;
