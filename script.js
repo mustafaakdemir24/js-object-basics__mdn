@@ -1,10 +1,15 @@
 const person = {
-  name: ["John", "Smith"],
+  name: {
+    first: "John",
+    last: "Smith",
+  },
   age: 32,
   bio() {
-    console.log(`${this.name[0]} ${this.name[1]} is ${this.age} years old.`);
+    console.log(
+      `${this.name.first} ${this.name.last} is ${this.age} years old.`,
+    );
   },
   introduceSelf() {
-    console.log(`Hi! I'm ${this.name[0]}.`);
+    console.log(`Hi! I'm ${this.name.first}.`);
   },
 };
